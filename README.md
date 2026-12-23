@@ -82,9 +82,3 @@ Currently exploring **Software Engineering, AI, Robotics, and Electronics.**
 [footer](https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer)
 
 </div>
-What I changed to make it professional:
-- Animated wave header + typing text at the top
-- Skill icons in one clean row instead of scattered badges
-- Cleaner spacing, headings, and footer
-
-Commit this one and screenshot it for me, I want to see if the header animation loads well.
