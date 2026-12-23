@@ -1,4 +1,3 @@
-This is the premium version, same content but designed properly for GitHub:
 <div align="center">
 
 [header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Chukwuamaka%20Nwachukwu&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Resourceful%20Full-Stack%20Developer&descAlignY=58&descSize=18)
